@@ -1,0 +1,37 @@
+# Core API & Server
+fastapi>=0.104.0
+uvicorn[standard]>=0.24.0
+pydantic>=2.5.0
+python-multipart>=0.0.6
+groq>=0.9.0
+python-dateutil>=2.9.0
+python-dotenv>=1.0.0
+
+# RAG & Embeddings
+faiss-cpu>=1.7.4
+sentence-transformers>=2.5.0
+torch>=2.0.0
+numpy>=1.26.0
+
+# Data pipeline (for building knowledge base)
+datasets>=2.18.0
+pandas>=2.2.0
+scikit-learn>=1.4.0
+requests>=2.31.0
+tqdm>=4.66.0
+openpyxl>=3.1.0  # For Excel files
+
+# Guardrails
+better-profanity>=0.7.0
+langdetect>=1.0.9
+
+# Security / encryption
+cryptography>=42.0.0
+passlib>=1.7.4
+bcrypt>=4.0.0
+
+# Evaluation
+rouge-score>=0.1.2
+
+# Utilities
+colorama>=0.4.6
